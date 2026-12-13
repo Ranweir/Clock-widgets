@@ -36,8 +36,3 @@ jobs:
         with:
           name: ClockWidget-apk
           path: ${{ env.PROJECT_DIR }}/app/build/outputs/apk/debug/*.apk
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ClockWidget-Blur-LSPosed-apk
-          path: ${{ env.PROJECT_DIR }}/blurxp/build/outputs/apk/debug/*.apk
